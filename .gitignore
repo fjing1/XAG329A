@@ -1,0 +1,14 @@
+# Secrets: the assignment folders keep API keys in .env files
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Generated files
+.ipynb_checkpoints/
+a3_submission.zip
+XAG329A-A2/XAG329A-A2/

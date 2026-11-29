@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Submission bundle
+a3_submission.zip
